@@ -40,7 +40,7 @@ migrations/       SQL-миграции goose
 
 ```bash
 cp .env.example .env   # при необходимости отредактируйте значения
-docker compose up --build
+make up
 ```
 
 Поднимаются три сервиса:
